@@ -1,0 +1,1 @@
+# MoneyLog-repo-skeleton-va-DB-sxema-hujjati
